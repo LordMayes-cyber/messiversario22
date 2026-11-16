@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9dcc3">
+  <title>22 meses · Septiembre 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <style>
+    :root{--kraft:#e9dcc3;--kraft-dark:#cdb894;--paper:#fffdf6;--ink:#2e2a26;--muted:#6f655a;--blue:#2f4b7c;--red:#b5483b;--mustard:#d9a441;--sage:#8fa58a;
+      --hand:"Caveat","Segoe Print",cursive;--type:"Special Elite","Courier New",monospace;--sans:"Segoe UI",system-ui,Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--kraft);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:hidden;
+      background-image:radial-gradient(#0000000a 1px,transparent 1px);background-size:6px 6px}
+    img{display:block;max-width:100%}button{font:inherit}
+    :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+
+    .hero{min-height:86vh;display:grid;place-items:center;padding:60px 16px;text-align:center}
+    .stickynote{display:inline-block;padding:10px 18px;background:#ffe98a;font:700 22px var(--hand);transform:rotate(-3deg);box-shadow:2px 4px 8px #0002}
+    .hero h1{margin:26px 0 10px;font:400 clamp(36px,6.6vw,68px)/1.15 var(--type);min-height:2.4em}
+    .hero h1 .caret{display:inline-block;width:.08em;height:.9em;margin-left:4px;background:var(--ink);vertical-align:-.1em;animation:caret 1s steps(1) infinite}
+    @keyframes caret{50%{opacity:0}}
+    .hero p{margin:0 auto;max-width:520px;font:700 26px/1.3 var(--hand);color:var(--blue)}
+    .arrow{display:inline-block;margin-top:26px;font:700 24px var(--hand);color:var(--red);text-decoration:none}
+
+    /* Cuaderno */
+    .notebook{position:relative;width:min(1100px,94vw);margin:0 auto;padding:clamp(24px,4vw,56px) clamp(16px,4vw,56px) clamp(40px,5vw,70px) clamp(40px,6vw,90px);
+      background:var(--paper);border-radius:6px 16px 16px 6px;box-shadow:0 20px 50px #5b45252e;
+      background-image:linear-gradient(90deg,transparent clamp(28px,4.5vw,66px),#e8a0a0 clamp(28px,4.5vw,66px) calc(clamp(28px,4.5vw,66px) + 2px),transparent 0),repeating-linear-gradient(var(--paper) 0 31px,#d4e1ef 32px)}
+    .notebook::before{content:"";position:absolute;left:10px;top:30px;bottom:30px;width:14px;background:radial-gradient(circle,#c9c1b3 0 5px,transparent 6px) 0 0/14px 40px repeat-y}
+    .nb-title{margin:0 0 30px;font:700 clamp(34px,5vw,52px)/1.1 var(--hand);color:var(--blue)}
+    .nb-title small{display:block;font:500 22px var(--hand);color:var(--muted)}
+    .scrap{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,36px) clamp(14px,2.5vw,30px)}
+    .snap{position:relative;margin:0;padding:10px 10px 12px;background:#fff;box-shadow:0 6px 14px #0002;transform:rotate(var(--r));cursor:zoom-in;transition:transform .3s}
+    .snap:hover{transform:rotate(0) scale(1.04);z-index:2}
+    .snap img{width:100%;aspect-ratio:var(--ar,4/5);object-fit:cover}
+    .snap figcaption{margin-top:6px;text-align:center;font:700 21px/1.1 var(--hand);color:var(--ink)}
+    .tape{position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;transform:rotate(var(--tr,-4deg));opacity:.85;
+      background:repeating-linear-gradient(45deg,var(--tc) 0 6px,#fff6 6px 12px)}
+    .doodle{position:absolute;font:700 26px var(--hand);color:var(--red);pointer-events:none}
+
+    .viewer{border:0;padding:0;background:transparent;max-width:92vw}
+    .viewer::backdrop{background:#2e2a26e0}
+    .viewer img{max-height:80vh;width:auto;margin:auto;border:12px solid #fff;border-bottom-width:40px}
+    .viewer button{display:block;margin:14px auto 0;border:0;border-radius:999px;padding:10px 20px;background:var(--paper);cursor:pointer;font-weight:700}
+
+    /* Máquina de escribir */
+    .typewriter-sec{padding:90px 16px}
+    .machine{width:min(760px,100%);margin:0 auto}
+    .sheet{position:relative;margin:0 6% -24px;padding:clamp(26px,5vw,48px) clamp(20px,5vw,46px) 60px;background:var(--paper);box-shadow:0 -6px 20px #0001;min-height:340px}
+    .sheet .date{margin:0 0 6px;font:14px var(--type);color:var(--muted)}
+    .sheet h3{margin:0 0 20px;font:400 clamp(22px,4vw,30px) var(--type)}
+    .sheet p{margin:0 0 14px;font:17px/1.85 var(--type);white-space:pre-wrap}
+    .sheet .sign{font:700 28px var(--hand)!important;color:var(--red);text-align:right}
+    .body{position:relative;height:120px;border-radius:26px 26px 14px 14px;background:linear-gradient(#3b3631,#1f1c19);box-shadow:0 18px 36px #0005;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:20px}
+    .body::before{content:"";position:absolute;top:-14px;left:3%;right:3%;height:20px;border-radius:10px;background:linear-gradient(#777,#333)}
+    .key{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fafafa,#cfc8bd);border:2px solid #111;font:12px var(--type);display:grid;place-items:center;color:#222}
+    .key.down{transform:translateY(3px);background:#bdb5a8}
+    .controls{display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .controls button{border:2px solid var(--ink);border-radius:999px;padding:11px 20px;background:var(--paper);font:15px var(--type);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+    .controls button.primary{background:var(--mustard)}
+    footer{padding:30px 16px 44px;text-align:center;color:var(--muted);font:700 22px var(--hand)}
+    @media(max-width:760px){.scrap{grid-template-columns:repeat(2,1fr)}.key:nth-child(n+7){display:none}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <span class="stickynote">Septiembre 2027 · 22 meses</span>
+      <h1><span id="titulo">Otra página para nuestra historia</span><span class="caret" aria-hidden="true"></span></h1>
+      <p>…y la quise escribir a mano, como se escriben las cosas importantes.</p>
+      <a class="arrow" href="#cuaderno">mire mi cuaderno ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="cuaderno" style="padding:20px 0 40px">
+      <div class="notebook">
+        <h2 class="nb-title">Recortes de nosotros <small>pegados con cinta y mucho cariño</small></h2>
+        <div class="scrap" id="scrap"></div>
+        <span class="doodle" style="right:6%;top:24px">♡ ♡</span>
+        <span class="doodle" style="left:8%;bottom:16px;color:var(--blue)">22 meses ✿</span>
+      </div>
+    </section>
+
+    <section class="typewriter-sec" id="maquina">
+      <div class="machine">
+        <article class="sheet" id="hoja" aria-live="off">
+          <p class="date">Septiembre de 2027 · 22 meses</p>
+          <h3>Querida mía:</h3>
+          <p>Veintidós meses. Quise escribirle esta carta despacio, letra por letra, porque usted se merece que piense bien cada palabra.</p>
+          <p>A veces la vida va tan rápido que se nos olvida decir lo importante. Así que aquí va: gracias. Gracias por su paciencia, por sus mensajes, por cómo me cuida y por la forma en que hace que un día cualquiera se vuelva bonito.</p>
+          <p>Si tuviera que llenar un cuaderno entero con lo que me gusta de usted, me faltarían páginas: su risa, su ternura, su fuerza, la manera en que me mira cuando cree que no me doy cuenta.</p>
+          <p>Faltan dos meses para nuestros dos años, y le prometo seguir escribiendo esta historia con la misma ilusión del primer día.</p>
+          <p>Feliz mesiversario, mi reina. La amo.</p>
+          <p class="sign">Con amor, su escritor favorito ♥</p>
+        </article>
+        <div class="body" aria-hidden="true" id="teclas"></div>
+        <div class="controls"><button type="button" class="primary" id="escribir">⌨ Escribir la carta otra vez</button><button type="button" id="saltar">Mostrar todo</button></div>
+      </div>
+    </section>
+  </main>
+  <footer>hecho especialmente para usted · septiembre 2027 ♡</footer>
+  <dialog class="viewer" id="visor"><img id="vimg" src="" alt=""><button type="button" id="cerrar">Cerrar</button></dialog>
+
+  <script>
+    const calma=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Cuaderno
+    const notas=['nuestro día favorito','esa sonrisa','juntitos','aventura nueva','mi lugar seguro','qué bonito momento','otra vez usted','para siempre'];
+    const cintas=['#d9a441','#8fa58a','#b5483b','#2f4b7c','#e8a0a0','#d9a441','#8fa58a','#b5483b'];
+    const giros=[-3,2.5,-1.5,3.5,2,-3.5,1.5,-2],ar=['4/5','1/1','3/4','4/5','1/1','4/5','3/4','1/1'];
+    const scrap=document.getElementById('scrap'),visor=document.getElementById('visor'),vimg=document.getElementById('vimg');
+    notas.forEach((t,i)=>{const n=i+1,f=document.createElement('figure');f.className='snap';f.tabIndex=0;f.setAttribute('role','button');
+      f.style.setProperty('--r',giros[i]+'deg');f.style.setProperty('--ar',ar[i]);
+      f.innerHTML=`<span class="tape" style="--tc:${cintas[i]};--tr:${-giros[i]*1.5}deg"></span><img src="img/${n}.jpeg" alt="Recuerdo ${n} de nosotros" loading="lazy"><figcaption>${t}</figcaption>`;
+      const open=()=>{vimg.src=`img/${n}.jpeg`;vimg.alt=`Recuerdo ${n} de nosotros`;visor.showModal()};
+      f.onclick=open;f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};scrap.appendChild(f)});
+    document.getElementById('cerrar').onclick=()=>visor.close();visor.onclick=e=>{if(e.target===visor)visor.close()};
+
+    // Título tecleado
+    const tit=document.getElementById('titulo'),frase=tit.textContent;
+    if(!calma){tit.textContent='';let k=0;const t=setInterval(()=>{tit.textContent=frase.slice(0,++k);if(k>=frase.length)clearInterval(t)},70)}
+
+    // Teclas decorativas
+    const teclas=document.getElementById('teclas');'TEAMOMUCHO'.split('').forEach(c=>{const s=document.createElement('span');s.className='key';s.textContent=c;teclas.appendChild(s)});
+    const keys=[...teclas.children];
+
+    // Carta tecleada
+    const hoja=document.getElementById('hoja'),partes=[...hoja.querySelectorAll('h3,p')],originales=partes.map(p=>p.textContent);
+    let timer=null;
+    function mostrarTodo(){clearTimeout(timer);partes.forEach((p,i)=>p.textContent=originales[i])}
+    function escribir(){clearTimeout(timer);if(calma){mostrarTodo();return}partes.forEach(p=>p.textContent='');let pi=0,ci=0;
+      (function paso(){if(pi>=partes.length)return;const txt=originales[pi];partes[pi].textContent=txt.slice(0,++ci);
+        const k=keys[Math.floor(Math.random()*keys.length)];k.classList.add('down');setTimeout(()=>k.classList.remove('down'),80);
+        if(ci>=txt.length){pi++;ci=0;timer=setTimeout(paso,380)}else timer=setTimeout(paso,txt[ci-1]===','||txt[ci-1]==='.'?160:28)})()}
+    document.getElementById('escribir').onclick=escribir;document.getElementById('saltar').onclick=mostrarTodo;
+    // Empieza a escribir sola cuando la hoja aparece en pantalla
+    let yaEscribio=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!yaEscribio){yaEscribio=true;escribir()}},{threshold:.35}).observe(hoja);
+  </script>
+</body>
+</html>
