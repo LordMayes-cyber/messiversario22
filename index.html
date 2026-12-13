@@ -1,144 +1,145 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9dcc3">
-  <title>22 meses · Septiembre 2027</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex">
+  <title>Veintidós meses</title>
+  <meta name="description" content="Otra página de nuestro cuaderno, escrita a mano.">
+  <meta property="og:title" content="Veintidós meses">
+  <meta property="og:description" content="Otra página de nuestro cuaderno, escrita a mano.">
+  <meta property="og:image" content="https://lordmayes-cyber.github.io/messiversario22/img/1.jpeg">
+  <meta property="og:url" content="https://lordmayes-cyber.github.io/messiversario22/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Handlee&display=swap">
   <style>
-    :root{--kraft:#e9dcc3;--kraft-dark:#cdb894;--paper:#fffdf6;--ink:#2e2a26;--muted:#6f655a;--blue:#2f4b7c;--red:#b5483b;--mustard:#d9a441;--sage:#8fa58a;
-      --hand:"Caveat","Segoe Print",cursive;--type:"Special Elite","Courier New",monospace;--sans:"Segoe UI",system-ui,Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--kraft);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:hidden;
-      background-image:radial-gradient(#0000000a 1px,transparent 1px);background-size:6px 6px}
-    img{display:block;max-width:100%}button{font:inherit}
-    :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;scroll-behavior:smooth}
+    body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--letra);font-size:18px;line-height:1.65;overflow-wrap:break-word}
+    img{display:block;max-width:100%;height:auto}
+    h1,h2,h3,p,figure,ol,ul{margin:0;padding:0}
+    h1,h2,h3{font-weight:400;text-wrap:balance}
+    button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+    a{color:inherit;touch-action:manipulation}
+    ::selection{background:var(--acento);color:var(--fondo)}
+    :focus-visible{outline:2px solid var(--acento);outline-offset:4px}
+    .foto button{display:block;width:100%;cursor:zoom-in}
+    .foto img{width:100%}
+    .carta p{text-wrap:pretty}
+    .carta p + p{margin-top:1.15em}
+    .visor{width:100%;max-width:none;height:100%;height:100dvh;max-height:none;margin:0;border:0;padding:0;background:var(--visor,var(--fondo));color:var(--visor-tinta,var(--tinta));overflow:hidden}
+    .visor::backdrop{background:var(--visor,var(--fondo))}
+    .pista{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+    .pista::-webkit-scrollbar{display:none}
+    .pista:focus-visible{outline:0}
+    .pista figure{flex:0 0 100%;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;padding:calc(64px + env(safe-area-inset-top)) 16px calc(76px + env(safe-area-inset-bottom));scroll-snap-align:center;scroll-snap-stop:always}
+    .pista img{width:100%;height:100%;object-fit:contain}
+    .pista figcaption{text-align:center;font-size:17px;line-height:1.4;max-width:34em;margin:0 auto}
+    .mando{position:absolute;width:48px;height:48px;display:grid;place-items:center}
+    .mando svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .mando:disabled{opacity:.25;cursor:default}
+    .cerrar{top:calc(8px + env(safe-area-inset-top));right:8px}
+    .antes{left:8px;bottom:calc(12px + env(safe-area-inset-bottom))}
+    .luego{right:8px;bottom:calc(12px + env(safe-area-inset-bottom))}
+    .cuenta{position:absolute;left:0;right:0;bottom:calc(24px + env(safe-area-inset-bottom));text-align:center;font-size:15px;line-height:24px;font-variant-numeric:tabular-nums;pointer-events:none}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}}
 
-    .hero{min-height:86vh;display:grid;place-items:center;padding:60px 16px;text-align:center}
-    .stickynote{display:inline-block;padding:10px 18px;background:#ffe98a;font:700 22px var(--hand);transform:rotate(-3deg);box-shadow:2px 4px 8px #0002}
-    .hero h1{margin:26px 0 10px;font:400 clamp(36px,6.6vw,68px)/1.15 var(--type);min-height:2.4em}
-    .hero h1 .caret{display:inline-block;width:.08em;height:.9em;margin-left:4px;background:var(--ink);vertical-align:-.1em;animation:caret 1s steps(1) infinite}
-    @keyframes caret{50%{opacity:0}}
-    .hero p{margin:0 auto;max-width:520px;font:700 26px/1.3 var(--hand);color:var(--blue)}
-    .arrow{display:inline-block;margin-top:26px;font:700 24px var(--hand);color:var(--red);text-decoration:none}
-
-    /* Cuaderno */
-    .notebook{position:relative;width:min(1100px,94vw);margin:0 auto;padding:clamp(24px,4vw,56px) clamp(16px,4vw,56px) clamp(40px,5vw,70px) clamp(40px,6vw,90px);
-      background:var(--paper);border-radius:6px 16px 16px 6px;box-shadow:0 20px 50px #5b45252e;
-      background-image:linear-gradient(90deg,transparent clamp(28px,4.5vw,66px),#e8a0a0 clamp(28px,4.5vw,66px) calc(clamp(28px,4.5vw,66px) + 2px),transparent 0),repeating-linear-gradient(var(--paper) 0 31px,#d4e1ef 32px)}
-    .notebook::before{content:"";position:absolute;left:10px;top:30px;bottom:30px;width:14px;background:radial-gradient(circle,#c9c1b3 0 5px,transparent 6px) 0 0/14px 40px repeat-y}
-    .nb-title{margin:0 0 30px;font:700 clamp(34px,5vw,52px)/1.1 var(--hand);color:var(--blue)}
-    .nb-title small{display:block;font:500 22px var(--hand);color:var(--muted)}
-    .scrap{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,36px) clamp(14px,2.5vw,30px)}
-    .snap{position:relative;margin:0;padding:10px 10px 12px;background:#fff;box-shadow:0 6px 14px #0002;transform:rotate(var(--r));cursor:zoom-in;transition:transform .3s}
-    .snap:hover{transform:rotate(0) scale(1.04);z-index:2}
-    .snap img{width:100%;aspect-ratio:var(--ar,4/5);object-fit:cover}
-    .snap figcaption{margin-top:6px;text-align:center;font:700 21px/1.1 var(--hand);color:var(--ink)}
-    .tape{position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;transform:rotate(var(--tr,-4deg));opacity:.85;
-      background:repeating-linear-gradient(45deg,var(--tc) 0 6px,#fff6 6px 12px)}
-    .doodle{position:absolute;font:700 26px var(--hand);color:var(--red);pointer-events:none}
-
-    .viewer{border:0;padding:0;background:transparent;max-width:92vw}
-    .viewer::backdrop{background:#2e2a26e0}
-    .viewer img{max-height:80vh;width:auto;margin:auto;border:12px solid #fff;border-bottom-width:40px}
-    .viewer button{display:block;margin:14px auto 0;border:0;border-radius:999px;padding:10px 20px;background:var(--paper);cursor:pointer;font-weight:700}
-
-    /* Máquina de escribir */
-    .typewriter-sec{padding:90px 16px}
-    .machine{width:min(760px,100%);margin:0 auto}
-    .sheet{position:relative;margin:0 6% -24px;padding:clamp(26px,5vw,48px) clamp(20px,5vw,46px) 60px;background:var(--paper);box-shadow:0 -6px 20px #0001;min-height:340px}
-    .sheet .date{margin:0 0 6px;font:14px var(--type);color:var(--muted)}
-    .sheet h3{margin:0 0 20px;font:400 clamp(22px,4vw,30px) var(--type)}
-    .sheet p{margin:0 0 14px;font:17px/1.85 var(--type);white-space:pre-wrap}
-    .sheet .sign{font:700 28px var(--hand)!important;color:var(--red);text-align:right}
-    .body{position:relative;height:120px;border-radius:26px 26px 14px 14px;background:linear-gradient(#3b3631,#1f1c19);box-shadow:0 18px 36px #0005;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:20px}
-    .body::before{content:"";position:absolute;top:-14px;left:3%;right:3%;height:20px;border-radius:10px;background:linear-gradient(#777,#333)}
-    .key{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fafafa,#cfc8bd);border:2px solid #111;font:12px var(--type);display:grid;place-items:center;color:#222}
-    .key.down{transform:translateY(3px);background:#bdb5a8}
-    .controls{display:flex;justify-content:center;gap:12px;margin-top:22px;flex-wrap:wrap}
-    .controls button{border:2px solid var(--ink);border-radius:999px;padding:11px 20px;background:var(--paper);font:15px var(--type);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
-    .controls button.primary{background:var(--mustard)}
-    footer{padding:30px 16px 44px;text-align:center;color:var(--muted);font:700 22px var(--hand)}
-    @media(max-width:760px){.scrap{grid-template-columns:repeat(2,1fr)}.key:nth-child(n+7){display:none}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+    /* Una hoja de cuaderno: renglones azules, letra a mano y fotos entre lineas. */
+    :root{--fondo:#fff;--tinta:#1f2f7a;--acento:#c8374a;--r:36px;--letra:"Handlee",cursive}
+    ::selection{color:#fff}
+    body{font-size:21px;line-height:var(--r)}
+    main{position:relative;max-width:820px;margin:0 auto;padding:var(--r) 20px calc(var(--r)*3 + env(safe-area-inset-bottom)) 52px;background:linear-gradient(var(--acento),var(--acento)) 36px 0/1px 100% no-repeat,repeating-linear-gradient(#0000 0 calc(var(--r) - 1px),#cfdaf0 calc(var(--r) - 1px) var(--r))}
+    h1{font-size:clamp(40px,11.4vw,62px);line-height:calc(var(--r)*2);margin-top:calc(var(--r)*2);padding-top:6px;margin-bottom:-6px}
+    main > p{max-width:24em}
+    .fotos{display:grid;grid-template-columns:1fr 1fr;gap:var(--r) 18px;margin:calc(var(--r)*2) 0 calc(var(--r)*3)}
+    .fotos .acostada{grid-column:1/-1}
+    .fotos .foto{background:#fff;align-self:start}
+    .fotos figcaption{padding-top:6px;font-size:20px;line-height:1.35}
+    .carta h2{font-size:34px;line-height:calc(var(--r)*2)}
+    .carta p + p{margin-top:var(--r)}
+    .carta .firma{text-align:right}
+    @media(min-width:800px){main{padding-left:120px;padding-right:60px;background-position:92px 0,0 0}.fotos{grid-template-columns:repeat(6,1fr);gap:var(--r) 24px}.fotos .foto:nth-child(n){grid-column:span 3}}
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div>
-      <span class="stickynote">Septiembre 2027 · 22 meses</span>
-      <h1><span id="titulo">Otra página para nuestra historia</span><span class="caret" aria-hidden="true"></span></h1>
-      <p>…y la quise escribir a mano, como se escriben las cosas importantes.</p>
-      <a class="arrow" href="#cuaderno">mire mi cuaderno ↓</a>
-    </div>
-  </header>
-
   <main>
-    <section id="cuaderno" style="padding:20px 0 40px">
-      <div class="notebook">
-        <h2 class="nb-title">Recortes de nosotros <small>pegados con cinta y mucho cariño</small></h2>
-        <div class="scrap" id="scrap"></div>
-        <span class="doodle" style="right:6%;top:24px">♡ ♡</span>
-        <span class="doodle" style="left:8%;bottom:16px;color:var(--blue)">22 meses ✿</span>
-      </div>
+    <h1>Veintidós meses</h1>
+    <p>Otra página para nuestra historia, escrita a mano, como se escriben las cosas importantes.</p>
+    <section class="fotos" aria-label="Ocho fotos de nosotros">
+      <figure class="foto acostada"><button type="button" aria-label="Ver en grande: Los dos en la mesa con sushi"><img src="img/1.jpeg" width="780" height="1040" alt="Los dos en la mesa con sushi" decoding="async"></button><figcaption>Sushi y usted. Buen plan.</figcaption></figure>
+      <figure class="foto"><button type="button" aria-label="Ver en grande: Los dos riendo muy juntos frente a la puerta"><img src="img/2.jpeg" width="960" height="1280" alt="Los dos riendo muy juntos frente a la puerta" loading="lazy" decoding="async"></button><figcaption>Esta me hace reír siempre.</figcaption></figure>
+      <figure class="foto"><button type="button" aria-label="Ver en grande: Ella colgada de la espalda de él en el agua"><img src="img/3.jpeg" width="780" height="1040" alt="Ella colgada de la espalda de él en el agua" loading="lazy" decoding="async"></button><figcaption>Bien agarrada de mí. No se suelte.</figcaption></figure>
+      <figure class="foto acostada"><button type="button" aria-label="Ver en grande: Los dos amarrados en un juego de la feria"><img src="img/4.jpeg" width="1280" height="960" alt="Los dos amarrados en un juego de la feria" loading="lazy" decoding="async"></button><figcaption>Valientes, más o menos.</figcaption></figure>
+      <figure class="foto"><button type="button" aria-label="Ver en grande: Los dos de noche en la feria"><img src="img/5.jpeg" width="960" height="1280" alt="Los dos de noche en la feria" loading="lazy" decoding="async"></button><figcaption>Qué noche más bonita.</figcaption></figure>
+      <figure class="foto"><button type="button" aria-label="Ver en grande: Los dos abrazados junto al mural"><img src="img/6.jpeg" width="960" height="1280" alt="Los dos abrazados junto al mural" loading="lazy" decoding="async"></button><figcaption>Elegantes los dos.</figcaption></figure>
+      <figure class="foto acostada"><button type="button" aria-label="Ver en grande: Los dos abrazados en el agua"><img src="img/7.jpeg" width="960" height="1280" alt="Los dos abrazados en el agua" loading="lazy" decoding="async"></button><figcaption>Aquí se me quitó el frío.</figcaption></figure>
+      <figure class="foto acostada"><button type="button" aria-label="Ver en grande: Los dos muy juntos de noche"><img src="img/8.jpeg" width="1280" height="960" alt="Los dos muy juntos de noche" loading="lazy" decoding="async"></button><figcaption>Bien pegaditos.</figcaption></figure>
     </section>
-
-    <section class="typewriter-sec" id="maquina">
-      <div class="machine">
-        <article class="sheet" id="hoja" aria-live="off">
-          <p class="date">Septiembre de 2027 · 22 meses</p>
-          <h3>Querida mía:</h3>
-          <p>Veintidós meses. Quise escribirle esta carta despacio, letra por letra, porque usted se merece que piense bien cada palabra.</p>
-          <p>A veces la vida va tan rápido que se nos olvida decir lo importante. Así que aquí va: gracias. Gracias por su paciencia, por sus mensajes, por cómo me cuida y por la forma en que hace que un día cualquiera se vuelva bonito.</p>
-          <p>Si tuviera que llenar un cuaderno entero con lo que me gusta de usted, me faltarían páginas: su risa, su ternura, su fuerza, la manera en que me mira cuando cree que no me doy cuenta.</p>
-          <p>Faltan dos meses para nuestros dos años, y le prometo seguir escribiendo esta historia con la misma ilusión del primer día.</p>
-          <p>Feliz mesiversario, mi reina. La amo.</p>
-          <p class="sign">Con amor, su escritor favorito ♥</p>
-        </article>
-        <div class="body" aria-hidden="true" id="teclas"></div>
-        <div class="controls"><button type="button" class="primary" id="escribir">⌨ Escribir la carta otra vez</button><button type="button" id="saltar">Mostrar todo</button></div>
-      </div>
+    <section class="carta">
+      <h2>Querida mía:</h2>
+      <p>Veintidós meses. Quise escribirle esta carta despacio, letra por letra, porque usted se merece que piense bien cada palabra.</p>
+      <p>A veces la vida va tan rápido que se nos olvida decir lo importante. Así que aquí va: gracias. Gracias por su paciencia, por sus mensajes, por cómo me cuida y por la forma en que hace que un día cualquiera se vuelva bonito.</p>
+      <p>Si tuviera que llenar un cuaderno entero con lo que me gusta de usted, me faltarían páginas: su risa, su ternura, su fuerza, la manera en que me mira cuando cree que no me doy cuenta.</p>
+      <p>Faltan dos meses para nuestros dos años, y le prometo seguir escribiendo esta historia con la misma ilusión del primer día.</p>
+      <p>Feliz mesiversario, mi reina. La amo.</p>
+      <p class="firma">Con amor, su escritor favorito</p>
     </section>
   </main>
-  <footer>hecho especialmente para usted · septiembre 2027 ♡</footer>
-  <dialog class="viewer" id="visor"><img id="vimg" src="" alt=""><button type="button" id="cerrar">Cerrar</button></dialog>
+
+  <dialog class="visor" id="visor" aria-label="Nuestras fotos en grande">
+    <div class="pista" id="pista" tabindex="0" aria-label="Deslice para ver más fotos"></div>
+    <button class="mando cerrar" type="button" id="cerrar" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="mando antes" type="button" id="antes" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <p class="cuenta" id="cuenta" aria-live="polite"></p>
+    <button class="mando luego" type="button" id="luego" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </dialog>
 
   <script>
-    const calma=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // Cuaderno
-    const notas=['nuestro día favorito','esa sonrisa','juntitos','aventura nueva','mi lugar seguro','qué bonito momento','otra vez usted','para siempre'];
-    const cintas=['#d9a441','#8fa58a','#b5483b','#2f4b7c','#e8a0a0','#d9a441','#8fa58a','#b5483b'];
-    const giros=[-3,2.5,-1.5,3.5,2,-3.5,1.5,-2],ar=['4/5','1/1','3/4','4/5','1/1','4/5','3/4','1/1'];
-    const scrap=document.getElementById('scrap'),visor=document.getElementById('visor'),vimg=document.getElementById('vimg');
-    notas.forEach((t,i)=>{const n=i+1,f=document.createElement('figure');f.className='snap';f.tabIndex=0;f.setAttribute('role','button');
-      f.style.setProperty('--r',giros[i]+'deg');f.style.setProperty('--ar',ar[i]);
-      f.innerHTML=`<span class="tape" style="--tc:${cintas[i]};--tr:${-giros[i]*1.5}deg"></span><img src="img/${n}.jpeg" alt="Recuerdo ${n} de nosotros" loading="lazy"><figcaption>${t}</figcaption>`;
-      const open=()=>{vimg.src=`img/${n}.jpeg`;vimg.alt=`Recuerdo ${n} de nosotros`;visor.showModal()};
-      f.onclick=open;f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};scrap.appendChild(f)});
-    document.getElementById('cerrar').onclick=()=>visor.close();visor.onclick=e=>{if(e.target===visor)visor.close()};
+    const $ = id => document.getElementById(id);
+    const quieto = matchMedia('(prefers-reduced-motion: reduce)');
+    document.documentElement.classList.add('js');
 
-    // Título tecleado
-    const tit=document.getElementById('titulo'),frase=tit.textContent;
-    if(!calma){tit.textContent='';let k=0;const t=setInterval(()=>{tit.textContent=frase.slice(0,++k);if(k>=frase.length)clearInterval(t)},70)}
+    /* Visor: toque una foto para verla en grande */
+    const visor = $('visor'), pista = $('pista'), fotos = [...document.querySelectorAll('.foto')];
+    let actual = 0, espera;
+    fotos.forEach((f, i) => {
+      const de = f.querySelector('img'), s = document.createElement('figure'), pie = document.createElement('figcaption'), img = new Image(de.width, de.height);
+      img.alt = de.alt; img.loading = 'lazy'; img.src = de.getAttribute('src');
+      pie.textContent = f.querySelector('figcaption')?.textContent ?? '';
+      s.append(img, pie); pista.append(s);
+      f.querySelector('button')?.addEventListener('click', () => verFoto(i));
+    });
+    function pintar(i) {
+      actual = i; $('cuenta').textContent = `${i + 1} de ${fotos.length}`;
+      $('antes').disabled = i === 0; $('luego').disabled = i === fotos.length - 1;
+    }
+    function ir(i, suave) {
+      i = Math.max(0, Math.min(fotos.length - 1, i));
+      pista.scrollTo({ left: i * pista.clientWidth, behavior: suave && !quieto.matches ? 'smooth' : 'instant' });
+      pintar(i);
+    }
+    function verFoto(i) { visor.showModal(); ir(i, false); }
+    pista.addEventListener('scroll', () => {
+      clearTimeout(espera);
+      espera = setTimeout(() => { if (visor.open) pintar(Math.round(pista.scrollLeft / pista.clientWidth)); }, 90);
+    }, { passive: true });
+    $('antes').onclick = () => ir(actual - 1, true);
+    $('luego').onclick = () => ir(actual + 1, true);
+    $('cerrar').onclick = () => visor.close();
+    visor.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual + 1, true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual - 1, true); }
+    });
+    addEventListener('resize', () => { if (visor.open) ir(actual, false); });
+    document.querySelectorAll('[data-ver]').forEach(b => b.addEventListener('click', () => verFoto(b.dataset.ver - 1)));
 
-    // Teclas decorativas
-    const teclas=document.getElementById('teclas');'TEAMOMUCHO'.split('').forEach(c=>{const s=document.createElement('span');s.className='key';s.textContent=c;teclas.appendChild(s)});
-    const keys=[...teclas.children];
-
-    // Carta tecleada
-    const hoja=document.getElementById('hoja'),partes=[...hoja.querySelectorAll('h3,p')],originales=partes.map(p=>p.textContent);
-    let timer=null;
-    function mostrarTodo(){clearTimeout(timer);partes.forEach((p,i)=>p.textContent=originales[i])}
-    function escribir(){clearTimeout(timer);if(calma){mostrarTodo();return}partes.forEach(p=>p.textContent='');let pi=0,ci=0;
-      (function paso(){if(pi>=partes.length)return;const txt=originales[pi];partes[pi].textContent=txt.slice(0,++ci);
-        const k=keys[Math.floor(Math.random()*keys.length)];k.classList.add('down');setTimeout(()=>k.classList.remove('down'),80);
-        if(ci>=txt.length){pi++;ci=0;timer=setTimeout(paso,380)}else timer=setTimeout(paso,txt[ci-1]===','||txt[ci-1]==='.'?160:28)})()}
-    document.getElementById('escribir').onclick=escribir;document.getElementById('saltar').onclick=mostrarTodo;
-    // Empieza a escribir sola cuando la hoja aparece en pantalla
-    let yaEscribio=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!yaEscribio){yaEscribio=true;escribir()}},{threshold:.35}).observe(hoja);
+    /* Cada foto ocupa renglones enteros, para que el texto siga cayendo sobre la linea */
+    const renglon = 36, cuadrar = () => document.querySelectorAll('.fotos').forEach(s => {
+      s.style.paddingBottom = ''; const sobra = s.offsetHeight % renglon; if (sobra) s.style.paddingBottom = renglon - sobra + 'px';
+    });
+    cuadrar(); document.fonts.ready.then(cuadrar); addEventListener('load', cuadrar); addEventListener('resize', cuadrar);
   </script>
 </body>
 </html>
